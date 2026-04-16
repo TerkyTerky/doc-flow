@@ -13,6 +13,7 @@
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "@doc-flow/api": "workspace:*",
+    "@doc-flow/editor": "workspace:*",
     "@orpc/client": "latest",
     "@orpc/react-query": "latest",
     "@tanstack/react-query": "latest",

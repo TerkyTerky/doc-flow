@@ -1,0 +1,33 @@
+{
+  "name": "@doc-flow/editor",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.22.3",
+    "@tiptap/extension-placeholder": "latest",
+    "@tiptap/pm": "latest",
+    "@tiptap/react": "latest",
+    "@tiptap/starter-kit": "latest",
+    "@tiptap/suggestion": "^3.22.3",
+    "lucide-react": "^0.368.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tippy.js": "^6.3.7"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  }
+}

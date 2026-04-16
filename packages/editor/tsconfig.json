@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* 核心基座 */
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    
+    /* 解决当前报错的绝对核心 */
+    "jsx": "react-jsx",
+    
+    /* 类型安全与互操作性 */
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    
+    /* 告诉 TS 我们是在写一个库，需要导出类型 */
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "rootDir": "./src",
+    "outDir": "./dist"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
