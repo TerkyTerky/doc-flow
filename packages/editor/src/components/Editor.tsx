@@ -1,7 +1,7 @@
 import { useEditor, EditorContent } from '@tiptap/react';
 import StarterKit from '@tiptap/starter-kit';
 import Placeholder from '@tiptap/extension-placeholder';
-import { CustomBlock } from '../extensions/BlockNode';
+import { CustomParagraph } from '../extensions/BlockNode';
 import { SlashMenu } from '../extensions/SlashMenu';
 
 interface EditorProps {
@@ -12,11 +12,11 @@ interface EditorProps {
 export const DocFlowEditor = ({ initialContent, onChange }: EditorProps) => {
   const editor = useEditor({
     extensions: [
-      // 禁用默认的 paragraph，因为我们要用自己的 CustomBlock 替代它作为默认块
+      // 禁用原生的 paragraph，我们要用自定义的 CustomParagraph 替代
       StarterKit.configure({
-        paragraph: false, 
+        paragraph: false,
       }),
-      CustomBlock,
+      CustomParagraph, // 我们自定义的 paragraph，会覆盖原生行为
       SlashMenu,
       Placeholder.configure({
         placeholder: '输入 "/" 唤起命令菜单...',
@@ -27,7 +27,7 @@ export const DocFlowEditor = ({ initialContent, onChange }: EditorProps) => {
       type: 'doc',
       content: [
         {
-          type: 'customBlock', // 默认初始化一个我们自定义的块
+          type: 'paragraph', // 使用我们自定义的 paragraph 作为默认块
         },
       ],
     },

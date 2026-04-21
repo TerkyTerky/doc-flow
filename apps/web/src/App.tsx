@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query';
 import { orpc } from './orpc';
+import { DocFlowEditor } from '@doc-flow/editor';
 
 // 原生 TanStack Query Client
 const queryClient = new QueryClient();
@@ -23,6 +24,7 @@ function Main() {
       <div className="mt-8 p-4 bg-purple-50 rounded-lg border border-purple-200">
         <p className="text-purple-800">✅ Tailwind CSS is working correctly!</p>
       </div>
+      <DocFlowEditor />
     </div>
   );
 }
